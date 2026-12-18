@@ -1,6 +1,6 @@
 # Mena Hany
 
-**AI engineer and NLP researcher** · Dammam, Saudi Arabia
+**AI engineer and NLP researcher** · Cairo, Egypt
 
 I study how language models process Arabic and how vision-language models interpret cultural context. I’m pursuing an M.Sc. in Computer Science at KFUPM and teach computer science at MSA University.
 
