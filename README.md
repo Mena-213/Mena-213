@@ -2,13 +2,13 @@
 
 **AI engineer and NLP researcher** · Cairo, Egypt
 
-I study how language models process Arabic and how vision-language models interpret cultural context. I’m pursuing an M.Sc. in Computer Science at KFUPM and teach computer science at MSA University.
+I study how language models process Arabic and how vision-language models interpret cultural context. I earned my M.Sc. in Computer Science at KFUPM in December 2026 and teach computer science at MSA University.
 
 [Academic website](https://mena-213.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=X4pCZL0AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mena-hany-930013202/)
 
 ## Research
 
-My [master’s thesis](https://mena-213.github.io/cv/) investigates how to detect and mitigate cultural bias across six vision-language models and three datasets. My Arabic NLP research covers sentence segmentation, authorship attribution and AI-generated text detection.
+My [master’s thesis](https://mena-213.github.io/cv/), *Contrastive In-Context Learning and Preference Alignment for Arabic Cultural VQA*, examined how models answer questions about images in Arabic cultural contexts. My Arabic NLP research covers sentence segmentation, authorship attribution and AI-generated text detection.
 
 | Selected work | Published in |
 | --- | --- |
@@ -21,7 +21,7 @@ My [master’s thesis](https://mena-213.github.io/cv/) investigates how to detec
 
 ## Teaching and engineering
 
-I teach programming, security and operations research and have supervised undergraduate graduation projects. At Borne, I evaluated speech models for a language-learning application in English, French and Spanish.
+I teach programming, security and operations research and have supervised undergraduate graduation projects. At Borne, I evaluated speech models for a language-learning application in English, French and Spanish. At BuduCloud, I built predictive models and worked with engineers to integrate them into production systems.
 
 **Tools and methods:** Python, SQL, Git, PyTorch, transformers, LoRA, fine-tuning and model evaluation.
 
