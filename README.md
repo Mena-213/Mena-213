@@ -21,7 +21,7 @@ My [master’s thesis](https://mena-213.github.io/cv/), *Contrastive In-Context 
 
 ## Teaching and engineering
 
-I teach programming, security and operations research and have supervised undergraduate graduation projects. At Borne, I evaluated speech models for a language-learning application in English, French and Spanish. At BuduCloud, I built predictive models and worked with engineers to integrate them into production systems.
+I teach programming, security and operations research and have supervised undergraduate graduation projects. At Borne, I evaluated speech models for a language-learning application in English, French and Spanish.
 
 **Tools and methods:** Python, SQL, Git, PyTorch, transformers, LoRA, fine-tuning and model evaluation.
 
