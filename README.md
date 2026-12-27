@@ -19,6 +19,12 @@ My [master’s thesis](https://mena-213.github.io/cv/), *Contrastive In-Context 
 
 [Browse all publications](https://mena-213.github.io/publications/)
 
+## Selected projects
+
+- [Arabic Search Lab](https://github.com/Mena-213/arabic-search-lab) · Compare BM25 and multilingual retrieval with FastAPI and Qdrant. [Explore examples](https://mena-213.github.io/comparison.html).
+- [AI text detection](https://github.com/Mena-213/ai-text-pooling) · Compare MiniLM pooling methods on 783 held-out HC3 Finance question pairs.
+- [Speech Error Audit](https://github.com/Mena-213/speech-error-audit) · Find transcription regressions hidden by aggregate word error rates.
+
 ## Teaching and engineering
 
 I teach programming, security and operations research and have supervised undergraduate graduation projects. At Borne, I evaluated speech models for a language-learning application in English, French and Spanish.
